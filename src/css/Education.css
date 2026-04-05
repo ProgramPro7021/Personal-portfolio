@@ -1,0 +1,113 @@
+.education-section {
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #02061784, #0f172aa3);
+  color: #fff;
+  text-align: center;
+}
+
+.education-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  font-weight: 700;
+  font-family: 'Playfair Display', 'Poppins', serif;
+  animation: slideDownFade 0.7s ease-out;
+}
+
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CONTAINER */
+.education-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.edu-card {
+  width: 280px;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: left;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  opacity: 0;
+  transform: scale(0.7) translateY(30px);
+  animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) translateY(30px);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* stagger animation */
+.edu-card:nth-child(1){ animation-delay: 0.2s; }
+.edu-card:nth-child(2){ animation-delay: 0.4s; }
+.edu-card:nth-child(3){ animation-delay: 0.6s; }
+
+/* hover */
+.edu-card:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 25px 50px rgba(56, 189, 248, 0.3);
+  background: rgba(56, 189, 248, 0.1);
+}
+
+/* TEXT */
+.edu-card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.edu-institute {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.edu-year {
+  font-size: 0.9rem;
+  color: #22c55e;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.edu-score {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  font-family: 'Inter', sans-serif;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .education-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
