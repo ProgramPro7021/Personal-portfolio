@@ -1,1 +1,8 @@
 
+.app-layout {
+  min-height: 100vh;
+  background-image: url('../asse'); /* put image in public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
