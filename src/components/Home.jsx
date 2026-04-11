@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import '../css/Home.css'
-import banner from '../assets/banner.jpg'
+import banner from '../assets/banner.JPG'
 import resume from '../assets/resume.pdf'
 
 const Home = () => {
